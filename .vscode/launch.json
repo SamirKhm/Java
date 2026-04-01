@@ -1,0 +1,157 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "PairSum2",
+      "request": "launch",
+      "mainClass": "PairSum2",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "PairSum",
+      "request": "launch",
+      "mainClass": "PairSum",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "MaxWater",
+      "request": "launch",
+      "mainClass": "MaxWater",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "MultiD",
+      "request": "launch",
+      "mainClass": "MultiD",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "MultiD_Array",
+      "request": "launch",
+      "mainClass": "ArrayList.MultiD_Array",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "Array_List",
+      "request": "launch",
+      "mainClass": "Array_List",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "Array_List",
+      "request": "launch",
+      "mainClass": "ArrayList.Array_List",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "Arrays",
+      "request": "launch",
+      "mainClass": "Backtracking.Arrays",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "CheckSortedArray",
+      "request": "launch",
+      "mainClass": "CheckSortedArray",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "IncDec",
+      "request": "launch",
+      "mainClass": "Recursion.IncDec",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "SuperDemo",
+      "request": "launch",
+      "mainClass": "SuperDemo",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "StaticDemo",
+      "request": "launch",
+      "mainClass": "StaticDemo",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "Oops4",
+      "request": "launch",
+      "mainClass": "Oops4",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "Oops3",
+      "request": "launch",
+      "mainClass": "Oops3",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "Oops2",
+      "request": "launch",
+      "mainClass": "Oops2",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "Oops",
+      "request": "launch",
+      "mainClass": "Oops",
+      "projectName": "Java_ApnaCollege_c6ef7305"
+    },
+    {
+      "type": "java",
+      "name": "Array_II",
+      "request": "launch",
+      "mainClass": "Array_II",
+      "projectName": "Java_ApnaCollege_41fdfa48"
+    },
+    {
+      "type": "java",
+      "name": "string",
+      "request": "launch",
+      "mainClass": "Strings.string",
+      "projectName": "Java_ApnaCollege_21e7cf84"
+    },
+    {
+      "type": "java",
+      "name": "Sorting",
+      "request": "launch",
+      "mainClass": "Sorting",
+      "projectName": "Java_ApnaCollege_21e7cf84"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/Anmol sir/Documents",
+      "program": "c:/Users/Anmol sir/Documents/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
